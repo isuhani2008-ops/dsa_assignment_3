@@ -1,0 +1,47 @@
+Reverse Sorted Data: 0.05522656440734863 seconds
+
+===================================
+INSERTION SORT - DATA SIZE: 5000
+===================================
+Random Data: 0.7232730388641357 seconds
+Sorted Data: 0.0012171268463134766 seconds
+Reverse Sorted Data: 1.6285159587860107 seconds
+
+===================================
+INSERTION SORT - DATA SIZE: 10000
+===================================
+Random Data: 2.7987327575683594 seconds
+Sorted Data: 0.0015347003936767578 seconds
+Reverse Sorted Data: 5.622182846069336 seconds
+
+Reverse Sorted Data: 0.002244234085083008 seconds
+
+===================================
+MERGE SORT - DATA SIZE: 5000
+===================================
+Random Data: 0.015720367431640625 seconds
+Sorted Data: 0.009511947631835938 seconds
+Reverse Sorted Data: 0.010928869247436523 seconds
+
+===================================
+MERGE SORT - DATA SIZE: 10000
+===================================
+Random Data: 0.0337061882019043 seconds
+Sorted Data: 0.022581100463867188 seconds
+Reverse Sorted Data: 0.0231478214263916 seconds
+
+Reverse Sorted Data: 0.002153635025024414 seconds
+
+===================================
+QUICK SORT - DATA SIZE: 5000
+===================================
+Random Data: 0.014853954315185547 seconds
+Sorted Data: 0.013049840927124023 seconds
+Reverse Sorted Data: 0.014654159545898438 seconds
+
+===================================
+QUICK SORT - DATA SIZE: 10000
+===================================
+Random Data: 0.025976181030273438 seconds
+Sorted Data: 0.028664350509643555 seconds
+Reverse Sorted Data: 0.02622222900390625 seconds
